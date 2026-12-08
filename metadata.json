@@ -1,0 +1,6 @@
+{
+  "name": "Puzzle Words",
+  "description": "Piece the picture together and spell the matching word in this storybook jigsaw and word puzzle game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
